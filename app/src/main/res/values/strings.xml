@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">BrewMate</string>
+    <string name="splash_background_desc">Splash background image</string>
+    <string name="logo_desc">BrewMate app logo</string>
+    <string name="splash_title">BrewMate</string>
+</resources>
